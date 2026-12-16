@@ -1,0 +1,32 @@
+[{"stream_name":"stderr","time":7.420946005,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.420999762,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.487297514,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.487331941,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.487337745,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.487341951,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.228037005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.2280738,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.228078086,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.228081246,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.127956998,"data":"data: /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra\n"}
+,{"stream_name":"stdout","time":18.088189664,"data":"library: dropping 110,615 spectra with precursor error \u003e 25 ppm\n"}
+,{"stream_name":"stdout","time":66.962876223,"data":"library: 2,428,993 spectra, 274,387 structures, RDKit masses=yes (52s)\n"}
+,{"stream_name":"stdout","time":346.351893181,"data":"hold-out NP  (enveda-np-examples hidden, n=250): MRR@25=0.9011  [100% still have spectra in other libraries]\n"}
+,{"stream_name":"stdout","time":529.959305693,"data":"hold-out A   (other spectra kept, n=200): MRR@25=0.8548\n"}
+,{"stream_name":"stdout","time":619.676182834,"data":"hold-out B   (all spectra hidden, n=100): MRR@25=0.0772\n"}
+,{"stream_name":"stdout","time":619.676233862,"data":"validation took 553s\n"}
+,{"stream_name":"stdout","time":620.0413532,"data":"test: 1,213 spectra, 400 molecules\n"}
+,{"stream_name":"stdout","time":715.918554538,"data":"  ranked 100/400 molecules (96s)\n"}
+,{"stream_name":"stdout","time":736.900139159,"data":"  ranked 200/400 molecules (117s)\n"}
+,{"stream_name":"stdout","time":756.055966787,"data":"  ranked 300/400 molecules (136s)\n"}
+,{"stream_name":"stdout","time":774.618701031,"data":"  ranked 400/400 molecules (155s)\n"}
+,{"stream_name":"stdout","time":774.618743167,"data":"wrote /kaggle/working/submission.csv (400 molecules, format OK)\n"}
+,{"stream_name":"stderr","time":777.98853787,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":777.988572148,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":778.160078349,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":778.160108381,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":779.110035961,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":779.201239976,"data":"[NbConvertApp] Writing 30975 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":782.496568009,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":783.242000321,"data":"[NbConvertApp] Writing 413656 bytes to __results__.html\n"}
+]

@@ -1,0 +1,7 @@
+molecule_id,smiles
+m_caffeine,CN1C=NC2=C1C(=O)N(C)C(=O)N2C;OCC1OC(O)C(O)C(O)C1O;CN1CCCC1c1cccnc1;CC(=O)Nc1ccc(O)cc1;OC(=O)c1ccccc1O;NCCc1ccc(O)cc1;O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12;CC1=CC(=O)C=CC1=O;CCN(CC)CC;OC1CCCCC1;OCC(O)CO;c1ccccc1;CC(C)O;CCO
+m_tyramine,NCCc1ccc(O)cc1;OC(=O)c1ccccc1O;CC(=O)Nc1ccc(O)cc1;CC1=CC(=O)C=CC1=O;CN1CCCC1c1cccnc1;CCN(CC)CC;OC1CCCCC1;OCC1OC(O)C(O)C(O)C1O;OCC(O)CO;CN1C=NC2=C1C(=O)N(C)C(=O)N2C;c1ccccc1;CC(C)O;CCO;O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12
+m_salicylic,OC(=O)c1ccccc1O;NCCc1ccc(O)cc1;CC(=O)Nc1ccc(O)cc1;CC1=CC(=O)C=CC1=O;CN1CCCC1c1cccnc1;CCN(CC)CC;OC1CCCCC1;OCC1OC(O)C(O)C(O)C1O;OCC(O)CO;CN1C=NC2=C1C(=O)N(C)C(=O)N2C;c1ccccc1;CC(C)O;CCO;O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12
+m_glucose,OCC1OC(O)C(O)C(O)C1O;CN1C=NC2=C1C(=O)N(C)C(=O)N2C;CN1CCCC1c1cccnc1;CC(=O)Nc1ccc(O)cc1;OC(=O)c1ccccc1O;NCCc1ccc(O)cc1;CC1=CC(=O)C=CC1=O;O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12;CCN(CC)CC;OC1CCCCC1;OCC(O)CO;c1ccccc1;CC(C)O;CCO
+m_chrysin,O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12;CN1C=NC2=C1C(=O)N(C)C(=O)N2C;OCC1OC(O)C(O)C(O)C1O;CN1CCCC1c1cccnc1;CC(=O)Nc1ccc(O)cc1;OC(=O)c1ccccc1O;NCCc1ccc(O)cc1;CC1=CC(=O)C=CC1=O;CCN(CC)CC;OC1CCCCC1;OCC(O)CO;c1ccccc1;CC(C)O;CCO
+m_nicotine,CN1CCCC1c1cccnc1;CC(=O)Nc1ccc(O)cc1;OCC1OC(O)C(O)C(O)C1O;OC(=O)c1ccccc1O;NCCc1ccc(O)cc1;CN1C=NC2=C1C(=O)N(C)C(=O)N2C;CC1=CC(=O)C=CC1=O;CCN(CC)CC;OC1CCCCC1;OCC(O)CO;c1ccccc1;O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12;CC(C)O;CCO

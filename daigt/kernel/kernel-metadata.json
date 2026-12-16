@@ -1,0 +1,30 @@
+{
+    "id":  "kallalmukherjer/daigt-2nd-place-rerun",
+    "title":  "DAIGT 2nd place rerun",
+    "code_file":  "daigt-2nd-place-rerun.py",
+    "language":  "python",
+    "kernel_type":  "script",
+    "is_private":  true,
+    "enable_gpu":  true,
+    "enable_tpu":  false,
+    "enable_internet":  false,
+    "keywords":  [
+                     "gpu"
+                 ],
+    "dataset_sources":  [
+                            "thedrcat/daigt-v2-train-dataset",
+                            "wowfattie/daigtconfigs",
+                            "wowfattie/daigttrained11"
+                        ],
+    "kernel_sources":  [
+
+                       ],
+    "competition_sources":  [
+                                "llm-detect-ai-generated-text"
+                            ],
+    "model_sources":  [
+
+                      ],
+    "docker_image":  "gcr.io/kaggle-private-byod/python@sha256:84bb67e18341567a26c4aff1dc0fe64acb3a5550d5ec142ff0e5db6a03cf6154",
+    "machine_shape":  "NvidiaTeslaT4"
+}
